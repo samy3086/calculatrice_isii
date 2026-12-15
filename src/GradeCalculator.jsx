@@ -43,6 +43,18 @@ export default function GradeCalculator() {
   const setField = (key, value) =>
     setState((prev) => ({ ...prev, [key]: value }));
 
+  const setNote = (key, value) => {
+    if (value === "") {
+      setField(key, value);
+      return;
+    }
+
+    const note = Number(value);
+    if (Number.isFinite(note)) {
+      setField(key, String(Math.min(20, Math.max(0, note))));
+    }
+  };
+
   const results = useMemo(() => {
     const modules = MODULES.map((m) => {
       let sum = 0;
@@ -132,7 +144,7 @@ export default function GradeCalculator() {
                     step="0.25"
                     placeholder="–"
                     value={state[noteKey] ?? ""}
-                    onChange={(e) => setField(noteKey, e.target.value)}
+                    onChange={(e) => setNote(noteKey, e.target.value)}
                   />
                   <input
                     type="number"
