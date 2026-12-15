@@ -6,7 +6,7 @@ const MODULES = [
   { id: "ds", name: "DS", coef: 2, parts: ["Cours", "TD"] },
   { id: "archi", name: "Archi", coef: 3, parts: ["Cours", "TD", "TP"] },
   { id: "image", name: "Image", coef: 2, parts: ["Cours", "TP"] },
-  { id: "dss", name: "DSS", coef: 1, parts: ["Cours", "TD"] },
+  { id: "dss", name: "DSS", coef: 1, parts: ["Cours"] },
   { id: "reseau", name: "Réseau", coef: 2, parts: ["Cours", "TP"] },
   { id: "securite", name: "Sécurité", coef: 2, parts: ["Cours", "TD"] },
   { id: "co", name: "CO", coef: 2, parts: ["Cours", "TD"] },
